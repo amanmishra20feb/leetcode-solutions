@@ -19,6 +19,7 @@ Learning, building, and growing every single day
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0134-gas-station) |
 | [0948-bag-of-tokens](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0948-bag-of-tokens) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3452-sum-of-good-numbers](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/3452-sum-of-good-numbers) |
 ## Tree
 |  |
@@ -61,6 +62,7 @@ Learning, building, and growing every single day
 | ------- |
 | [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0948-bag-of-tokens](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0948-bag-of-tokens) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Greedy
 |  |
 | ------- |
@@ -84,4 +86,8 @@ Learning, building, and growing every single day
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [2161-partition-array-according-to-given-pivot](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 <!---LeetCode Topics End-->

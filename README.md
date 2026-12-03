@@ -15,6 +15,7 @@ Learning, building, and growing every single day
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0134-gas-station) |
 | [0948-bag-of-tokens](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0948-bag-of-tokens) |
@@ -58,6 +59,7 @@ Learning, building, and growing every single day
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0948-bag-of-tokens](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 ## Greedy
 |  |
@@ -68,9 +70,18 @@ Learning, building, and growing every single day
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0948-bag-of-tokens](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0948-bag-of-tokens) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->

@@ -4,7 +4,7 @@ import heapq
 class KthLargest(object):
 
     def __init__(self, k, nums):
-        self.k = k
+        self.k = k 
         self.heap = nums
 
         heapq.heapify(self.heap)
@@ -18,8 +18,8 @@ class KthLargest(object):
         if len(self.heap) > self.k:
             heapq.heappop(self.heap)
 
-
         return self.heap[0]
+
 
 # Your KthLargest object will be instantiated and called as such:
 # obj = KthLargest(k, nums)

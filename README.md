@@ -30,6 +30,7 @@ Learning, building, and growing every single day
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -38,6 +39,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0547-number-of-provinces](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0938-range-sum-of-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -47,6 +49,7 @@ Learning, building, and growing every single day
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Stack
 |  |
 | ------- |
@@ -103,4 +106,5 @@ Learning, building, and growing every single day
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 <!---LeetCode Topics End-->

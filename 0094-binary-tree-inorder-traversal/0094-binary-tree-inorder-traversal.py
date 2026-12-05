@@ -10,7 +10,7 @@ class Solution(object):
 
         def inorder(node):
             if node is None:
-                return
+                return 
 
             inorder(node.left)
             result.append(node.val)
@@ -19,4 +19,7 @@ class Solution(object):
         inorder(root)
         return result
 
+
+
+        
      

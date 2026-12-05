@@ -8,12 +8,12 @@ class Solution(object):
     def searchBST(self, root, val):
 
         if root == None:
-            return 
+            return
 
         if root.val == val:
-            return root 
+            return root
 
-        if val <= root.val:
+        if val < root.val:
             return self.searchBST(root.left, val)
         return self.searchBST(root.right, val)
         

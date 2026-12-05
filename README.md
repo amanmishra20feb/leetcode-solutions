@@ -29,6 +29,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -45,6 +46,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Stack
 |  |
 | ------- |
@@ -100,4 +102,5 @@ Learning, building, and growing every single day
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->

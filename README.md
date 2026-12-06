@@ -30,6 +30,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -42,6 +43,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0547-number-of-provinces](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
@@ -52,6 +54,7 @@ Learning, building, and growing every single day
 | [0112-path-sum](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
@@ -137,4 +140,12 @@ Learning, building, and growing every single day
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## String
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
+## Backtracking
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->

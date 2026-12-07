@@ -11,11 +11,13 @@ Learning, building, and growing every single day
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0078-subsets) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Array
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0078-subsets) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0134-gas-station) |
 | [0215-kth-largest-element-in-an-array](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -147,5 +149,6 @@ Learning, building, and growing every single day
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->

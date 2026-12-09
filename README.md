@@ -7,6 +7,7 @@ Learning, building, and growing every single day
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -103,6 +104,7 @@ Learning, building, and growing every single day
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 ## Quicksort
 |  |
@@ -163,4 +165,8 @@ Learning, building, and growing every single day
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/amanmishra20feb/leetcode-solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
